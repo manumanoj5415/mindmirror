@@ -1,0 +1,225 @@
+/* --- Overall Dashboard --- */
+body {
+  background-color: #f6f5fb;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.dashboard {
+  padding: 40px;
+  text-align: center;
+  color: #222;
+  background-color: #f6f5fb;
+  min-height: 100vh;
+}
+
+/* --- Headings --- */
+.dashboard h1 {
+  font-size: 2.4rem;
+  margin-bottom: 8px;
+  color: #1f1f1f;
+  font-weight: 600;
+}
+
+.subtitle {
+  color: #6b6b6b;
+  font-size: 1rem;
+  margin-bottom: 35px;
+}
+
+/* --- Card Layout --- */
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05);
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* --- Quick Mood Log --- */
+.mood-log {
+  max-width: 1100px;
+  margin: 0 auto 40px;
+}
+
+.mood-log h3 {
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.mood-options {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.mood-options div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.mood-options div:hover {
+  transform: scale(1.1);
+}
+
+.mood-options p {
+  margin-top: 6px;
+  font-size: 15px;
+  color: #333;
+}
+
+/* --- Dashboard Row (Stress + BeYou) --- */
+.dashboard-row {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.dashboard-row .card {
+  flex: 1;
+  min-width: 420px;
+}
+
+/* --- Log Your Stress Section --- */
+.stress-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 30px;
+}
+
+.stress-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.icon-circle {
+  background: #fdecef;
+  color: #ff6600;
+  font-size: 22px;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stress-header h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.stress-header p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* --- Range Slider --- */
+.stress-slider {
+  width: 100%;
+  margin-top: 10px;
+  accent-color: #6c63ff;
+  height: 5px;
+}
+
+.stress-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  font-size: 14px;
+  color: #666;
+  width: 100%;
+}
+
+.submit-btn {
+  margin-top: 20px;
+  background: #6c63ff;
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.submit-btn:hover {
+  background: #5a53e5;
+}
+
+/* --- Be You Section --- */
+.be-you {
+  padding: 30px;
+}
+
+.be-you h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.be-you p {
+  color: #666;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+/* --- Dashboard Grid (Journal, Meditation, Breathing) --- */
+.dashboard-grid {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.feature {
+  width: 330px;
+  text-align: left;
+}
+
+.feature h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.feature p {
+  font-size: 14px;
+  color: #555;
+  margin: 10px 0 20px;
+}
+
+.feature button {
+  background: #6c63ff;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.feature button:hover {
+  background: #5a53e5;
+}

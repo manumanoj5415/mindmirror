@@ -1,0 +1,86 @@
+.progress-page {
+  flex: 1;
+  padding: 50px 0;
+  text-align: center;
+  background-color: #f9f9ff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Center the title */
+.progress-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #1a1a1a;
+  text-align: center;
+}
+
+.progress-subtitle {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+/* === One Card per Row, Centered === */
+.progress-grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* ✅ This centers all cards horizontally */
+  justify-content: center;
+  gap: 50px;
+  width: 100%;
+}
+
+/* Centered chart cards */
+.chart-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  width: 80%;               /* ✅ Nice centered width */
+  max-width: 1100px;        /* ✅ Keeps layout tight and clean */
+  margin: 0 auto;           /* ✅ Centers card perfectly */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.chart-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.chart-card h3 {
+  color: #1f1f1f;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.chart-card p {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 25px;
+}
+
+.goal-text {
+  color: #4b5563;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+/* Chart size */
+.recharts-responsive-container {
+  width: 100% !important;
+  height: 380px !important;
+}
+
+/* === Responsive for smaller devices === */
+@media (max-width: 768px) {
+  .chart-card {
+    width: 95%;
+    padding: 30px 20px;
+  }
+}

@@ -1,0 +1,124 @@
+.meditation-page {
+  padding: 40px;
+  background-color: #f8f7fc;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.meditation-title {
+  text-align: center;
+  font-size: 2.8rem;
+  color: #1c1c1c;
+  font-family: "Georgia", serif;
+  margin-bottom: 5px;
+}
+
+.meditation-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 40px;
+  font-size: 1rem;
+}
+
+/* ✅ Flexbox layout */
+.meditation-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.meditation-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  width: 320px; /* ✅ Card width for 3 per row */
+  min-height: 360px;
+}
+
+.meditation-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(108, 99, 255, 0.25);
+}
+
+.meditation-header {
+  background: linear-gradient(145deg, #edeaff, #ffffff);
+  text-align: center;
+  padding: 25px 0;
+}
+
+.meditation-img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+}
+
+.card-content {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-content h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.card-content .icon {
+  color: #6c63ff;
+  font-size: 1.2rem;
+}
+
+.card-content p {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-footer span {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+.play-btn {
+  background: #7a5cf0;
+  color: #fff;
+  border: none;
+  padding: 6px 15px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  font-size: 0.9rem;
+}
+
+.play-btn:hover {
+  background: #5e44c5;
+}
+
+/* ✅ Responsive layout: 1 card per row on small screens */
+@media (max-width: 768px) {
+  .meditation-card {
+    width: 100%;
+  }
+}

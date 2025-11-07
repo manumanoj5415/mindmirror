@@ -1,0 +1,143 @@
+.breathing-page {
+  background-color: #f7f6fb;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* ✅ Centers vertically */
+  align-items: center;     /* ✅ Centers horizontally */
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+.breathing-title {
+  font-size: 2.5rem;
+  font-family: "Georgia", serif;
+  color: #1c1c1c;
+  margin-bottom: 10px;
+}
+
+.breathing-subtitle {
+  color: #555;
+  font-size: 1rem;
+  max-width: 700px;
+  margin-bottom: 40px;
+  line-height: 1.5;
+}
+
+.breathing-container {
+  background: linear-gradient(145deg, #f8f6ff, #ffffff);
+  padding: 40px;
+  border-radius: 20px;
+  width: 420px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.breathing-circle {
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: white;
+  transition: all 2s ease;
+  background: linear-gradient(135deg, #8b79f7, #7a5cf0);
+  animation: breathePulse 4s ease-in-out infinite;
+}
+
+/* Step-based color changes */
+.breathing-circle.inhale {
+  background: linear-gradient(135deg, #6c63ff, #8b79f7);
+  animation: inhalePulse 4s ease-in-out infinite;
+}
+
+.breathing-circle.hold {
+  background: linear-gradient(135deg, #8b79f7, #9e95f5);
+}
+
+.breathing-circle.exhale {
+  background: linear-gradient(135deg, #7a5cf0, #6c63ff);
+  animation: exhalePulse 4s ease-in-out infinite;
+}
+
+/* Pulse animations */
+@keyframes inhalePulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+  100% { transform: scale(1); }
+}
+
+@keyframes exhalePulse {
+  0% { transform: scale(1.3); }
+  50% { transform: scale(1); }
+  100% { transform: scale(1.3); }
+}
+
+.breathing-instruction {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  max-width: 350px;
+}
+
+.breathing-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.pause-btn {
+  background: #7a5cf0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.pause-btn:hover {
+  background: #5e44c5;
+}
+
+.reset-btn {
+  background: #f2f2f2;
+  color: #333;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.reset-btn:hover {
+  background: #e0dff5;
+}
+
+/* ✅ Responsive: shrink on small screens */
+@media (max-width: 500px) {
+  .breathing-container {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .breathing-circle {
+    width: 140px;
+    height: 140px;
+    font-size: 1.5rem;
+  }
+
+  .breathing-title {
+    font-size: 2rem;
+  }
+}
